@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Django Carousel</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<style>
+.carousel-img {
+    height: 400px;
+    width: 100%;
+    object-fit: cover;
+    image-rendering: auto;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container mt-4">
+
+<h2 class="text-center mb-4">Bootstrap Carousel in Django</h2>
+
+<div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
+
+<div class="carousel-indicators">
+<button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active"></button>
+<button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1"></button>
+<button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2"></button>
+</div>
+
+<div class="carousel-inner">
+
+<div class="carousel-item active">
+<img src="/media/products/car1.jpg" class="d-block w-100 carousel-img">
+</div>
+
+<div class="carousel-item">
+<img src="/media/products/car2.jpg" class="d-block w-100 carousel-img">
+</div>
+
+<div class="carousel-item">
+<img src="/media/products/car3.jpg" class="d-block w-100 carousel-img">
+</div>
+
+</div>
+
+<button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+<span class="carousel-control-prev-icon"></span>
+</button>
+
+<button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+<span class="carousel-control-next-icon"></span>
+</button>
+
+</div>
+
+</div>
+
+</body>
+</html>

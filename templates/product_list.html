@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product List</title>
+</head>
+<body>
+
+<h2>Product List</h2>
+
+<a href="/add/">Add Product</a>
+
+<br><br>
+
+<ul>
+    {% for product in products %}
+        <li style="margin-bottom:20px;">
+            
+            <h3>{{ product.name }}</h3>
+            
+            <p>Price: {{ product.price }}</p>
+            
+            <img src="{{ product.image.url }}" width="150"><br><br>
+
+            <a href="/update/{{ product.id }}">Edit</a> |
+            <a href="/delete/{{ product.id }}">Delete</a>
+
+        </li>
+    {% empty %}
+        <p>No products available</p>
+    {% endfor %}
+</ul>
+
+</body>
+</html>

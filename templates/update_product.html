@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Product</title>
+</head>
+<body>
+
+<h2>Update Product</h2>
+
+<form method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+    
+    Name: <input type="text" name="name" value="{{ product.name }}"><br><br>
+    Price: <input type="number" name="price" value="{{ product.price }}"><br><br>
+    Image: <input type="file" name="image"><br><br>
+    
+    <button type="submit">Update</button>
+</form>
+
+</body>
+</html>
